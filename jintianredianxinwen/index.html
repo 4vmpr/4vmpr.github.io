@@ -1,0 +1,990 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今天热点新闻十条_今日热点十条速览_每日要闻十条精选</title>
+<meta name="description" content="今天热点新闻十条官方速览：每日十条要闻精选，覆盖政务民生、科技财经、文体生活与城市动态，帮助读者快速掌握当日要闻脉络。">
+<meta name="keywords" content="今天热点新闻十条,今日热点十条速览,每日要闻十条精选">
+<link rel="canonical" href="https://www.jinritenews.example/">
+<meta property="og:title" content="今天热点新闻十条_今日热点十条速览_每日要闻十条精选">
+<meta property="og:description" content="每日十条要闻精选，覆盖政务民生、科技财经、文体生活与城市动态，快速掌握当日重要信息。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsMediaOrganization",
+  "name": "今天热点新闻十条",
+  "url": "https://www.jinritenews.example/",
+  "description": "每日十条要闻速览平台，提供今天热点新闻十条的精选内容、栏目解读与生活资讯。",
+  "foundingDate": "2019-05-12",
+  "publishingPrinciples": "https://www.jinritenews.example/principles",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "编辑部",
+    "email": "editor@jinritenews.example",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f5b78;
+  --brand-2:#13808f;
+  --accent:#c9742a;
+  --ink:#16232b;
+  --muted:#5a6b74;
+  --line:#d9e3e7;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,91,120,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1rem,1.6vw,1.2rem);color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(15,91,120,.28);
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text small{font-weight:500;color:var(--muted);font-size:.68rem;letter-spacing:1px}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink);
+  font-size:.92rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e6f2f5;color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0d5065 0%,#14707f 55%,#1c8b8a 100%);
+  color:#fff;padding:clamp(2.2rem,5vw,4rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.18),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 span{color:#ffd9a8}
+.hero p{color:#dceff2;margin:0 0 1.4rem;font-size:clamp(.95rem,1.3vw,1.05rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;border-radius:11px;padding:.7rem 1.3rem;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1.5px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:#ffce8a;color:#0b3a48}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.08)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);
+  padding:1.1rem 1.2rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;letter-spacing:.5px}
+.hero-card ol{margin:0;padding-left:1.15rem;font-size:.9rem;color:#e2f3f5}
+.hero-card li{margin-bottom:.42rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:1.6rem;font-size:.82rem;color:#bfe2e8}
+.hero-meta strong{display:block;font-size:1.25rem;color:#fff;letter-spacing:.5px}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{margin-bottom:clamp(1.2rem,3vw,2rem)}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;color:var(--brand);letter-spacing:.5px}
+.section-head .eyebrow{
+  display:inline-block;font-size:.74rem;letter-spacing:2px;font-weight:800;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.35rem;
+}
+.section-head p{color:var(--muted);margin:0;max-width:70ch}
+.alt{background:#eaf3f5}
+
+/* today ten */
+.ten-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.1rem;counter-reset:ten}
+.ten-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem 1rem;position:relative;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.ten-item:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d7de}
+.ten-item::before{
+  counter-increment:ten;content:counter(ten,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#bfdbe2;line-height:1;
+  letter-spacing:1px;margin-bottom:.5rem;display:block;
+}
+.ten-item h3{font-size:1.02rem;margin:0 0 .45rem;color:var(--ink);line-height:1.45}
+.ten-item p{margin:0 0 .9rem;font-size:.9rem;color:var(--muted)}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto}
+.tag{
+  font-size:.72rem;background:#e6f2f5;color:#0f5b78;border-radius:999px;
+  padding:.18rem .62rem;font-weight:700;
+}
+.ten-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:.85rem;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.like-btn,.fav-btn,.copy-btn{
+  background:#f2f8fa;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .75rem;font-size:.78rem;font-weight:700;color:var(--brand);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{background:#dbedf2;transform:translateY(-1px)}
+.like-btn[aria-pressed="true"]{background:#0f5b78;color:#fff;border-color:#0f5b78}
+.fav-btn[aria-pressed="true"]{background:#c9742a;color:#fff;border-color:#c9742a}
+.ten-source{font-size:.74rem;color:#8397a0}
+
+/* filter/search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:440px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1.5px solid var(--line);border-radius:11px;
+  font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(19,128,143,.15);outline:none}
+.search-box button{
+  background:var(--brand);color:#fff;border:0;border-radius:11px;padding:.6rem 1.1rem;
+  font-weight:700;font-size:.9rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:#0b4a61}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.84rem;font-weight:700;color:var(--muted);cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.84rem;color:var(--muted);margin:0 0 1rem}
+.result-note strong{color:var(--brand)}
+
+/* news list */
+.news-list{display:grid;gap:1rem}
+.news-row{
+  display:grid;grid-template-columns:220px 1fr;gap:1.1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.news-row:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#b9d7de}
+.news-row figure{margin:0;overflow:hidden;background:#eaf3f5}
+.news-row figure img{width:100%;height:100%;min-height:150px;object-fit:cover;transition:transform .4s}
+.news-row:hover figure img{transform:scale(1.05)}
+.news-body{padding:1rem 1.2rem 1rem .3rem;display:flex;flex-direction:column}
+.news-body h3{font-size:1.05rem;margin:.15rem 0 .45rem;line-height:1.45}
+.news-body h3 a{color:var(--ink)}
+.news-body h3 a:hover{color:var(--brand)}
+.news-meta{font-size:.76rem;color:#8397a0;margin-bottom:.5rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.news-body p{margin:0 0 .8rem;font-size:.9rem;color:var(--muted)}
+.hidden{display:none !important}
+
+/* about / columns */
+.cols-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.1rem}
+.col-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;transition:transform .2s,box-shadow .2s;
+}
+.col-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.col-card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6f2f5,#cfe9ee);color:var(--brand);
+  font-size:1.1rem;font-weight:800;margin-bottom:.75rem;
+}
+.col-card h3{font-size:1.05rem;margin:0 0 .5rem}
+.col-card p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* editor note */
+.editor-note{
+  background:var(--card);border-left:5px solid var(--accent);border-radius:14px;
+  padding:1.4rem 1.5rem;box-shadow:var(--shadow);margin-top:1.4rem;
+}
+.editor-note h3{margin:0 0 .6rem;font-size:1.1rem;color:var(--brand)}
+.editor-note p{margin:0 0 .7rem;font-size:.93rem;color:var(--muted)}
+.editor-note p:last-child{margin-bottom:0}
+.editor-sign{font-size:.82rem;color:#8397a0;font-style:normal}
+
+/* stats */
+.stats-row{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:1rem;
+  margin-top:1.6rem;
+}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.6rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.97rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f2f8fa}
+.faq-q .plus{color:var(--brand-2);font-weight:800;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* contact / footer */
+.cta-band{
+  background:linear-gradient(135deg,#0f5b78,#12808a);color:#fff;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.4rem);text-align:center;margin:0 0 clamp(1.5rem,4vw,2.5rem);
+}
+.cta-band h2{font-size:clamp(1.2rem,2.4vw,1.6rem);margin:0 0 .6rem}
+.cta-band p{margin:0 auto 1.2rem;color:#d7eff3;max-width:56ch;font-size:.95rem}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+.site-footer{background:#0d3a49;color:#c6dde3;padding:2.2rem 0 1.4rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1.5rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{margin:0 0 .6rem;color:#a9c8d1}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c6dde3}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#8fb4bf;font-size:.8rem;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#0d3a49;color:#fff;padding:.7rem 1.25rem;border-radius:999px;
+  font-size:.87rem;font-weight:700;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  z-index:120;transition:transform .3s ease;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,91,120,.35);opacity:0;visibility:hidden;
+  transition:opacity .25s,visibility .25s,transform .2s;z-index:110;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px);background:#0b4a61}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+  .news-row{grid-template-columns:180px 1fr}
+  .news-body{padding-right:.9rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(15,91,120,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:520px}
+  .main-nav ul{flex-direction:column;padding:.5rem .8rem 1rem;gap:.15rem}
+  .main-nav a{padding:.65rem .8rem}
+  .header-inner{position:relative}
+  .news-row{grid-template-columns:1fr}
+  .news-row figure img{min-height:180px}
+  .news-body{padding:0 1.1rem 1.1rem}
+  .hero{padding:1.8rem 0 2.2rem}
+  .toolbar{align-items:stretch}
+  .search-box{max-width:none;flex:1 1 100%}
+}
+@media (max-width:420px){
+  .ten-item::before{font-size:1.3rem}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="今天热点新闻十条首页">
+      <span class="mark" aria-hidden="true">十</span>
+      <span class="brand-text">
+        今天热点新闻十条
+        <small>DAILY TOP TEN</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 栏目</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#today">今日十条</a></li>
+        <li><a href="#news">要闻速览</a></li>
+        <li><a href="#columns">栏目解读</a></li>
+        <li><a href="#method">选稿原则</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系编辑部</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>今天热点新闻<span>十条</span><br>读懂当日要闻的关键脉络</h1>
+        <p>我们每天从公开信息中筛选十条最具公共价值的消息，覆盖政务民生、科技财经、文体生活与城市动态，用简洁的条目、清晰的分类和可信的出处，让忙碌的读者在十分钟内完成一次完整的信息梳理。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#today">查看今日十条</a>
+          <a class="btn btn-ghost" href="#method">了解选稿原则</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>2026/12/3</strong>本期更新日期</div>
+          <div><strong>10</strong>今日精选条目</div>
+          <div><strong>6</strong>覆盖栏目方向</div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>此刻最受关注的三条</h2>
+        <ol>
+          <li>城市冬季供暖保障方案发布，重点社区完成管网巡检。</li>
+          <li>新一代本地化算力节点投入使用，中小团队调用成本下降。</li>
+          <li>全国青少年冬季联赛开赛，基层场馆免费开放时段同步公布。</li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <section id="today" aria-labelledby="today-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Today's Ten</span>
+        <h2 id="today-title">今天热点新闻十条 · 逐条速览</h2>
+        <p>以下十条均按“发生了什么、影响谁、下一步看什么”三段式整理，每条标注所属栏目与信息来源类型，便于读者快速判断与自己生活的关联度。</p>
+      </div>
+      <div class="ten-grid" id="tenGrid">
+        <article class="ten-item" data-topic="政务">
+          <h3>冬季供暖保障专项方案落地</h3>
+          <p>多地供热企业完成管网压力巡检与老旧小区入户排查，公布24小时报修通道，并对困难家庭取暖补贴申领流程作出简化说明。</p>
+          <div class="tag-row"><span class="tag">政务民生</span><span class="tag">供暖保障</span></div>
+          <div class="ten-foot">
+            <span class="ten-source">来源类型：政务公告</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>128</b></button>
+          </div>
+        </article>
+        <article class="ten-item" data-topic="科技">
+          <h3>本地化算力节点扩容投用</h3>
+          <p>新增节点面向中小企业与科研团队开放预约，单位算力调用成本较上一季度回落，配套的数据合规指引同步更新。</p>
+          <div class="tag-row"><span class="tag">科技前沿</span><span class="tag">算力服务</span></div>
+          <div class="ten-foot">
+            <span class="ten-source">来源类型：行业发布</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>97</b></button>
+          </div>
+        </article>
+        <article class="ten-item" data-topic="财经">
+          <h3>年末消费市场促销规则细化</h3>
+          <p>针对跨平台满减与预售定金问题，相关规则进一步明确退款时限与信息披露要求，消费者维权渠道保持全天受理。</p>
+          <div class="tag-row"><span class="tag">财经观察</span><span class="tag">消费维权</span></div>
+          <div class="ten-foot">
+            <span class="ten-source">来源类型：公开通报</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>86</b></button>
+          </div>
+        </article>
+        <article class="ten-item" data-topic="科技">
+          <h3>人工智能辅助诊疗试点扩围</h3>
+          <p>试点医院在影像初筛、慢病随访两个环节引入辅助系统，明确由执业医师完成最终判断，并保留人工复核记录。</p>
+          <div class="tag-row"><span class="tag">科技前沿</span><span class="tag">医疗健康</span></div>
+          <div class="ten-foot">
+            <span class="ten-source">来源类型：机构通报</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>74</b></button>
+          </div>
+        </article>
+        <article class="ten-item" data-topic="文体">
+          <h3>青少年冬季联赛开赛</h3>
+          <p>赛事覆盖多个赛区，基层场馆在周末增设免费开放时段，报名与赛程查询入口统一上线，家长可通过小程序查看实时比分。</p>
+          <div class="tag-row"><span class="tag">文体生活</span><span class="tag">群众体育</span></div>
+          <div class="ten-foot">
+            <span class="ten-source">来源类型：赛事实况</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>69</b></button>
+          </div>
+        </article>
+        <article class="ten-item" data-topic="民生">
+          <h3>公共交通冬季时刻表调整</h3>
+          <p>多条线路在早晚高峰加密班次，首班车时间小幅提前，部分站点新增无障碍候车设施与实时到站提示屏。</p>
+          <div class="tag-row"><span class="tag">城市运行</span><span class="tag">出行提示</span></div>
+          <div class="ten-foot">
+            <span class="ten-source">来源类型：运营公告</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>62</b></button>
+          </div>
+        </article>
+        <article class="ten-item" data-topic="财经">
+          <h3>跨境电商年末备货节奏加快</h3>
+          <p>多个口岸增设通关通道，仓储备货周期缩短，物流企业提醒消费者关注跨境包裹的预计送达时间窗口。</p>
+          <div class="tag-row"><span class="tag">财经观察</span><span class="tag">跨境物流</span></div>
+          <div class="ten-foot">
+            <span class="ten-source">来源类型：行业信息</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>55</b></button>
+          </div>
+        </article>
+        <article class="ten-item" data-topic="文体">
+          <h3>冬季文旅线路集中发布</h3>
+          <p>围绕冰雪体验、温泉休闲与非遗展示推出主题线路，多地景区明确预约入园与限流规则，并公布夜间开放时段。</p>
+          <div class="tag-row"><span class="tag">文体生活</span><span class="tag">文旅消费</span></div>
+          <div class="ten-foot">
+            <span class="ten-source">来源类型：文旅发布</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>51</b></button>
+          </div>
+        </article>
+        <article class="ten-item" data-topic="民生">
+          <h3>校园食品安全检查进入抽查阶段</h3>
+          <p>重点核查食材进货台账、后厨留样与保温配送环节，同步公布可查询的整改反馈渠道，家长代表可参与开放日。</p>
+          <div class="tag-row"><span class="tag">政务民生</span><span class="tag">食品安全</span></div>
+          <div class="ten-foot">
+            <span class="ten-source">来源类型：现场检查</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>48</b></button>
+          </div>
+        </article>
+        <article class="ten-item" data-topic="科技">
+          <h3>新职业标准培训目录更新</h3>
+          <p>数字运营、智能设备运维等方向新增课程模块，培训认证与岗位能力要求的对应关系更加清晰，报名渠道集中开放。</p>
+          <div class="tag-row"><span class="tag">政策信息</span><span class="tag">职业发展</span></div>
+          <div class="ten-foot">
+            <span class="ten-source">来源类型：公开目录</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>44</b></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">News Brief</span>
+        <h2 id="news-title">今日要闻速览与延伸阅读</h2>
+        <p>除了十条主线，我们还补充当日值得留意的延伸信息。可按关键词搜索或按栏目筛选，快速定位自己关心的方向。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索要闻</label>
+          <input id="searchInput" type="search" placeholder="搜索要闻，如：供暖、算力、赛事" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="按栏目筛选">
+          <button class="chip active" type="button" data-filter="all">全部</button>
+          <button class="chip" type="button" data-filter="政务">政务民生</button>
+          <button class="chip" type="button" data-filter="科技">科技前沿</button>
+          <button class="chip" type="button" data-filter="财经">财经观察</button>
+          <button class="chip" type="button" data-filter="文体">文体生活</button>
+          <button class="chip" type="button" data-filter="民生">城市运行</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote">当前显示 <strong id="visibleCount">5</strong> 条要闻，共 <strong>5</strong> 条。</p>
+
+      <div class="news-list" id="newsList">
+        <article class="news-row" data-cat="政务" data-keywords="供暖 供热 冬季 报修 补贴 民生">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=640&q=70" loading="lazy" width="640" height="420" alt="城市居民区供热管网巡检与冬季供暖保障现场">
+          </figure>
+          <div class="news-body">
+            <div class="news-meta"><span>政务民生</span><span>2026/12/3</span></div>
+            <h3><a href="#today">供暖保障进入关键期：巡检、报修、补贴三条线同步推进</a></h3>
+            <p>供热企业把管网压力监测频次提升到每日两次以上，老旧小区重点排查阀门与立管；对于低保、特困等家庭的取暖补贴，申领材料由原来多份简化为一份需求确认单，社区窗口提供代办服务。居民遇到室温不达标问题，可直接通过公布的在线通道提交工单并查看处理进度。</p>
+            <div class="ten-foot">
+              <span class="ten-source">延伸关键词：供暖保障 · 报修通道</span>
+              <div style="display:flex;gap:.45rem">
+                <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>63</b></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+                <button class="copy-btn" type="button" data-copy="供暖保障进入关键期：巡检、报修、补贴三条线同步推进">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-row" data-cat="科技" data-keywords="算力 人工智能 节点 数据 合规 科研">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=70" loading="lazy" width="640" height="420" alt="数据中心机房服务器机柜与本地化算力节点设备">
+          </figure>
+          <div class="news-body">
+            <div class="news-meta"><span>科技前沿</span><span>2026/12/3</span></div>
+            <h3><a href="#today">算力节点扩容后，中小团队的机会与边界在哪里</a></h3>
+            <p>新增节点采用分时预约机制，夜间与周末时段价格更低，适合训练任务排期灵活的团队。配套发布的数据合规指引明确了敏感信息的脱敏要求与日志留存期限，使用者需要在提交任务前完成用途声明。业内普遍认为，价格下降会先带动推理类应用的小规模试验。</p>
+            <div class="ten-foot">
+              <span class="ten-source">延伸关键词：本地算力 · 数据合规</span>
+              <div style="display:flex;gap:.45rem">
+                <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>58</b></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+                <button class="copy-btn" type="button" data-copy="算力节点扩容后，中小团队的机会与边界在哪里">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-row" data-cat="财经" data-keywords="消费 促销 退款 预售 跨境 物流 维权">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=640&q=70" loading="lazy" width="640" height="420" alt="年末消费促销季电商仓储与包裹分拣场景">
+          </figure>
+          <div class="news-body">
+            <div class="news-meta"><span>财经观察</span><span>2026/12/3</span></div>
+            <h3><a href="#today">年末促销规则更透明，消费者如何看懂定金与满减</a></h3>
+            <p>新规要求平台在支付前显著提示定金是否可退、满减门槛与叠加条件，退款申请需在规定时限内完成处理。跨境包裹方面，多个口岸增设通道缩短清关时间，但节日期间物流高峰仍可能造成延迟。建议下单前保存价格页面截图，遇到争议时便于说明。</p>
+            <div class="ten-foot">
+              <span class="ten-source">延伸关键词：消费维权 · 跨境物流</span>
+              <div style="display:flex;gap:.45rem">
+                <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>47</b></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+                <button class="copy-btn" type="button" data-copy="年末促销规则更透明，消费者如何看懂定金与满减">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-row" data-cat="文体" data-keywords="赛事 联赛 体育 场馆 文旅 冰雪 非遗">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=640&q=70" loading="lazy" width="640" height="420" alt="青少年冬季体育联赛比赛现场与观众看台">
+          </figure>
+          <div class="news-body">
+            <div class="news-meta"><span>文体生活</span><span>2026/12/3</span></div>
+            <h3><a href="#today">冬季赛事与文旅线路叠加，周末出行怎么安排更从容</a></h3>
+            <p>青少年冬季联赛进入小组赛阶段，多个基层场馆在周末提供免费开放时段，观众需提前预约。文旅部门同步推出冰雪体验、温泉休闲与非遗手工三条主题线路，部分景区实行分时段限流。建议关注官方预约入口的放票时间，并为户外项目准备保暖装备。</p>
+            <div class="ten-foot">
+              <span class="ten-source">延伸关键词：群众体育 · 冬季文旅</span>
+              <div style="display:flex;gap:.45rem">
+                <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>41</b></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+                <button class="copy-btn" type="button" data-copy="冬季赛事与文旅线路叠加，周末出行怎么安排更从容">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-row" data-cat="民生" data-keywords="公交 地铁 出行 时刻表 食品安全 校园 服务">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=640&q=70" loading="lazy" width="640" height="420" alt="城市公共交通站台与冬季早晚高峰通勤人群">
+          </figure>
+          <div class="news-body">
+            <div class="news-meta"><span>城市运行</span><span>2026/12/3</span></div>
+            <h3><a href="#today">通勤与校园两项服务细节调整，影响日常生活的具体变化</a></h3>
+            <p>公交与地铁在早晚高峰加密班次，部分站点新增实时到站提示屏和无障碍候车设施，冬季首班车时间略有提前。校园食品安全检查进入抽查阶段，重点核查进货台账与留样记录，并开放家长参与通道。这些调整看似细小，却直接关系到通勤效率和家庭日常安排。</p>
+            <div class="ten-foot">
+              <span class="ten-source">延伸关键词：出行提示 · 校园食品安全</span>
+              <div style="display:flex;gap:.45rem">
+                <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>39</b></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+                <button class="copy-btn" type="button" data-copy="通勤与校园两项服务细节调整，影响日常生活的具体变化">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="columns" aria-labelledby="columns-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Columns</span>
+        <h2 id="columns-title">六个栏目，构成今天热点新闻十条的完整视角</h2>
+        <p>我们把十条内容放在六个固定栏目中观察，既保证覆盖面的均衡，也让读者可以按兴趣长期跟踪同一方向的变化。</p>
+      </div>
+      <div class="cols-grid">
+        <div class="col-card reveal">
+          <div class="ico" aria-hidden="true">政</div>
+          <h3>政务民生</h3>
+          <p>关注供暖、教育、医疗、社保等与家庭直接相关的安排，重点提炼办理流程、时间节点和适用人群，方便读者判断是否需要提前准备材料。</p>
+        </div>
+        <div class="col-card reveal">
+          <div class="ico" aria-hidden="true">科</div>
+          <h3>科技前沿</h3>
+          <p>跟踪算力基础设施、人工智能应用与数字工具的实际落地，既讲技术进展，也讲成本、合规和普通使用者能感受到的变化。</p>
+        </div>
+        <div class="col-card reveal">
+          <div class="ico" aria-hidden="true">财</div>
+          <h3>财经观察</h3>
+          <p>聚焦消费市场、跨境贸易与企业经营环境的变化，用通俗语言说明规则调整对价格、退款和物流时效的影响。</p>
+        </div>
+        <div class="col-card reveal">
+          <div class="ico" aria-hidden="true">体</div>
+          <h3>文体生活</h3>
+          <p>覆盖赛事、演出、文旅线路和非遗展示，提供预约方式、开放时段和出行建议，帮助读者把信息转化为可执行的周末计划。</p>
+        </div>
+        <div class="col-card reveal">
+          <div class="ico" aria-hidden="true">城</div>
+          <h3>城市运行</h3>
+          <p>记录交通时刻调整、公共设施更新、食品安全检查等城市细节，强调变化发生的时间、地点和对日常出行的影响。</p>
+        </div>
+        <div class="col-card reveal">
+          <div class="ico" aria-hidden="true">职</div>
+          <h3>职业发展</h3>
+          <p>整理职业标准、培训目录与岗位能力要求的更新，帮助求职者和在职人员找到技能补强的方向与报名渠道。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" class="alt" aria-labelledby="method-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Editorial Standard</span>
+        <h2 id="method-title">十条是怎么选出来的</h2>
+        <p>十条并非简单按点击量排序，而是综合公共价值、影响范围、时效性和可核查性四个维度进行取舍，力求让有限的位置承载更有用的信息。</p>
+      </div>
+      <div class="cols-grid">
+        <div class="col-card reveal">
+          <h3>第一，公共价值优先</h3>
+          <p>与多数人的日常生活、办事流程、出行安排相关的内容排在前面；纯属小众偏好且缺乏公共影响的信息，通常放到延伸阅读或不予收录。</p>
+        </div>
+        <div class="col-card reveal">
+          <h3>第二，影响范围可判断</h3>
+          <p>能够说清楚“影响哪些人、影响多久、需要做什么”的条目优先。表述含糊、缺乏具体时间地点的消息，会先核实再决定是否使用。</p>
+        </div>
+        <div class="col-card reveal">
+          <h3>第三，时效以当日为准</h3>
+          <p>内容以更新日期当天及前一日的信息为主，跨日事件只保留仍在推进的部分，并在条目中注明进展阶段，避免把旧闻当作新消息。</p>
+        </div>
+        <div class="col-card reveal">
+          <h3>第四，来源可追溯</h3>
+          <p>每条内容标注来源类型，政务公告、机构通报、赛事实况与行业信息区分呈现，便于读者自行核验。对于存在争议的说法，我们不作单向判断。</p>
+        </div>
+      </div>
+
+      <div class="editor-note reveal">
+        <h3>编辑部的几句话</h3>
+        <p>今天热点新闻十条的目标不是制造紧张感，而是降低信息获取的摩擦。我们把复杂规则拆成可执行的步骤，把分散的进展放在同一条目下对照，让读者在有限的阅读时间里获得稳定的判断依据。</p>
+        <p>如果某条内容对您的生活产生了实际影响，或发现表述与事实不符，欢迎通过页面底部的联系方式反馈。编辑部会在核实后更新，并在下期十条规定中体现改进。</p>
+        <p class="editor-sign">编辑部 值班时间 每日 07:00—23:00</p>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat"><b>10</b><span>每日精选条目</span></div>
+        <div class="stat"><b>6</b><span>固定观察栏目</span></div>
+        <div class="stat"><b>24h</b><span>反馈响应窗口</span></div>
+        <div class="stat"><b>2019</b><span>持续更新至今</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于今日十条的常见问题</h2>
+        <p>整理读者最常提出的几个问题，涵盖更新节奏、内容范围与使用方式。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">今天热点新闻十条每天几点更新？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规更新时间为每日上午九点前后，遇重大进展会在午间补充修订标记。页面上的更新日期以当天为准，历史条目可在延伸阅读中回溯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么只保留十条，其他内容去哪了？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>十条是主体索引，用来保证阅读效率和覆盖面；非主线的延展信息放进“要闻速览”区域，按栏目和关键词组织，读者可以自行筛选查阅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">条目中的来源类型如何理解？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>来源类型用于提示信息最初的性质，例如政务公告侧重政策与办事流程，机构通报侧重组织发布，赛事实况与行业信息则分别对应文体和产业方向，方便读者判断证据强度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以引用或转载这里的内容吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>用于个人学习和非商业交流时，注明出处即可；商业用途请先联系编辑部确认授权范围，涉及第三方图片时还需遵循原图使用条款。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样才能把线索反馈给编辑部？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>页面底部提供了联系方式，反馈时说明事件时间、地点、涉及人群与可核查的来源，会显著提高核实效率。编辑部会在收到后尽快回复确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>把今天的热点，装进你的十分钟</h2>
+        <p>每天固定一次阅读，就能掌握十条要闻的来龙去脉。收藏本页，或把链接分享给需要的同事与家人，让信息流转更高效。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="shareTop">分享本页</button>
+          <button class="btn btn-ghost" type="button" id="copyTop">复制页面链接</button>
+        </div>
+      </div>
+      <div class="cols-grid">
+        <div class="col-card reveal">
+          <h3>编辑部信箱</h3>
+          <p>editor@jinritenews.example<br>用于线索反馈、内容纠错与合作咨询，工作日当天回复。</p>
+        </div>
+        <div class="col-card reveal">
+          <h3>内容更正</h3>
+          <p>发现事实错误或表述不当，请附上原文位置与依据，我们会标注更正时间并同步修订对应条目。</p>
+        </div>
+        <div class="col-card reveal">
+          <h3>图片说明</h3>
+          <p>页面配图用于呈现对应场景，版权归原权利人所有；如需具体署名信息，可来函索取清单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>今天热点新闻十条</h3>
+        <p>每日十条要闻速览，覆盖政务民生、科技前沿、财经观察、文体生活与城市运行，帮助读者在有限时间内建立完整的信息脉络。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#today">今日十条</a></li>
+          <li><a href="#news">要闻速览</a></li>
+          <li><a href="#columns">栏目解读</a></li>
+          <li><a href="#method">选稿原则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>栏目方向</h3>
+        <ul>
+          <li><a href="#columns">政务民生</a></li>
+          <li><a href="#columns">科技前沿</a></li>
+          <li><a href="#columns">财经观察</a></li>
+          <li><a href="#columns">文体生活</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系编辑部</h3>
+        <p>editor@jinritenews.example</p>
+        <p>值班时间 07:00—23:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 今天热点新闻十条 · 每日要闻十条精选</span>
+      <span>内容以公开信息整理，更新日期 2026/12/3</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞按钮 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('b');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      if(pressed){
+        numEl.textContent = num - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.nodeValue = '♡ 赞 ';
+      } else {
+        numEl.textContent = num + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已添加到收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || document.title;
+      var url = location.href.split('#')[0] + '#news';
+      var value = text + ' ' + url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(value).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = value; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(e){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 顶部复制与分享 */
+  document.getElementById('copyTop').addEventListener('click', function(){
+    var url = location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+  document.getElementById('shareTop').addEventListener('click', function(){
+    var data = { title: document.title, url: location.href.split('#')[0] };
+    if(navigator.share){
+      navigator.share(data).catch(function(){ showToast('已取消分享，或请手动复制链接'); });
+    } else {
+      showToast('当前浏览器不支持一键分享，请复制页面链接');
+    }
+  });
+
+  /* 搜索与筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = document.querySelectorAll('.chip');
+  var rows = document.querySelectorAll('.news-row');
+  var visibleCount = document.getElementById('visibleCount');
+  var resultNote = document.getElementById('resultNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    rows.forEach(function(row){
+      var cat = row.getAttribute('data-cat') || '';
+      var text = (row.textContent + ' ' + (row.getAttribute('data-keywords') || '')).toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var qOk = (!q) || text.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      row.classList.toggle('hidden', !ok);
+      if(ok) shown++;
+    });
+    visibleCount.textContent = shown;
+    resultNote.innerHTML = shown === 0
+      ? '没有找到匹配的要闻，请尝试更换关键词，如“供暖”“算力”“赛事”。'
+      : '当前显示 <strong>' + shown + '</strong> 条要闻，共 <strong>' + rows.length + '</strong> 条。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){ applyFilter(); });
+  searchInput.addEventListener('input', function(){ applyFilter(); });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('visible'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('visible'); });
+  }
+
+  /* 今日十条卡片点击点赞记录 */
+  document.querySelectorAll('#tenGrid .ten-item').forEach(function(card){
+    card.addEventListener('click', function(e){
+      if(e.target.closest('button')) return;
+      card.style.borderColor = '#c9742a';
+      setTimeout(function(){ card.style.borderColor = ''; }, 900);
+    });
+  });
+})();
+</script>
+</body>
+</html>
